@@ -1,0 +1,321 @@
+/* css/components.css */
+
+/* 1. BOTÕES (com estados) */
+.btn {
+  display: inline-block;
+  font-family: var(--font-family-heading);
+  font-size: var(--font-size-btn);
+  font-weight: var(--font-weight-medium);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid transparent;
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--border-radius);
+  transition: var(--transition);
+}
+
+.btn:hover, .btn:focus {
+  text-decoration: none;
+}
+
+/* Botão Primário */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--color-primary-dark);
+  color: var(--color-white);
+}
+
+/* Botão Secundário (Outline) */
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.btn-secondary:hover, .btn-secondary:focus {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+/* Estado Ativo */
+.btn:active {
+  transform: translateY(2px);
+}
+
+/* Estado Desabilitado */
+.btn:disabled {
+  background-color: var(--color-neutral-border);
+  color: var(--color-neutral-medium);
+  cursor: not-allowed;
+  border-color: var(--color-neutral-border);
+}
+
+/* 2. CARDS (para Projetos) */
+.card {
+  background-color: var(--color-white);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  overflow: hidden;
+  transition: var(--transition);
+  height: 100%; /* Para alinhar em linhas */
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.card-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: var(--space-m);
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Faz o corpo crescer */
+}
+
+.card-title {
+  font-size: 1.25rem;
+  margin-bottom: var(--space-s);
+}
+
+.card-text {
+  flex-grow: 1; /* Empurra o botão para baixo */
+  margin-bottom: var(--space-m);
+}
+
+.card-tags {
+  margin-bottom: var(--space-m);
+}
+
+/* 3. EMBLEMAS e TAGS */
+.badge, .tag {
+  display: inline-block;
+  padding: var(--space-xxs) var(--space-xs);
+  font-size: var(--font-size-small);
+  font-weight: var(--font-weight-medium);
+  border-radius: 4px;
+  margin-right: var(--space-xs);
+}
+
+.badge-secondary {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+}
+
+.tag-accent {
+  background-color: var(--color-accent);
+  color: var(--color-neutral-dark);
+}
+
+/* 4. FORMULÁRIOS ESTILIZADOS */
+.form-group {
+  margin-bottom: var(--space-m);
+}
+
+.form-group label {
+  display: block;
+  font-family: var(--font-family-heading);
+  font-weight: var(--font-weight-medium);
+  margin-bottom: var(--space-xs);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  padding: var(--space-s);
+  font-size: var(--font-size-body);
+  font-family: var(--font-family-body);
+  color: var(--color-neutral-medium);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-neutral-border);
+  border-radius: var(--border-radius);
+  transition: var(--transition);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(0, 90, 156, 0.2);
+}
+
+/* Validação Visual */
+.form-control:invalid:not(:placeholder-shown) {
+  border-color: var(--color-danger);
+  background-color: #fff8f8;
+}
+
+.form-control:valid {
+  border-color: var(--color-secondary);
+}
+
+fieldset {
+  border: 1px solid var(--color-neutral-border);
+  border-radius: var(--border-radius);
+  padding: var(--space-m);
+  margin-bottom: var(--space-l);
+}
+
+legend {
+  font-size: 1.25rem;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-neutral-dark);
+  padding: 0 var(--space-xs);
+}
+
+/* 5. FEEDBACK (Alertas) */
+.toast-container {
+  position: fixed;
+  bottom: var(--space-l); /* 32px do fundo */
+  right: var(--space-l); /* 32px da direita */
+  z-index: 1050;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s); /* Espaço entre toasts */
+}
+
+/* O toast individual */
+.toast {
+  display: flex;
+  align-items: center;
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--border-radius);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  border-left: 5px solid transparent; /* Faixa colorida */
+  width: 350px;
+  max-width: 90vw;
+  background-color: var(--color-white);
+  
+  /* Animação de entrada e saída */
+  opacity: 0;
+  transform: translateX(100%);
+  transition: all 0.4s ease-in-out;
+}
+
+/* Estado visível do toast */
+.toast.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Estado de saída do toast */
+.toast.hide {
+  opacity: 0;
+  transform: translateX(100%);
+}
+
+.toast-icon {
+  font-size: 1.5rem;
+  margin-right: var(--space-s);
+}
+
+.toast-message {
+  flex-grow: 1;
+}
+.toast-message strong {
+  color: var(--color-neutral-dark);
+}
+.toast-message p {
+  margin: 0;
+  font-size: var(--font-size-small);
+}
+
+.toast-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: var(--color-neutral-medium);
+  cursor: pointer;
+  line-height: 1;
+  padding-left: var(--space-s);
+}
+.toast-close:hover {
+  color: var(--color-neutral-dark);
+}
+
+/* Variações de Cor (baseadas nos alertas) */
+.toast-success {
+  border-left-color: var(--color-secondary);
+}
+.toast-success .toast-icon { color: var(--color-secondary); }
+
+.toast-danger {
+  border-left-color: var(--color-danger);
+}
+.toast-danger .toast-icon { color: var(--color-danger); }
+
+.toast-info {
+  border-left-color: var(--color-primary);
+}
+.toast-info .toast-icon { color: var(--color-primary); }
+}
+
+/* 6. FEEDBACK (Modal) */
+.modal {
+  display: none; /* Escondido por padrão */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5); /* Overlay */
+}
+
+.modal.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease-out; /* Animação no overlay */
+}
+
+.modal-content {
+  background-color: var(--color-white);
+  margin: auto;
+  padding: var(--space-l);
+  border-radius: var(--border-radius);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+  width: 90%;
+  position: relative;
+  animation: slideDown 0.3s ease-out; /* Animação no conteúdo */
+}
+
+.modal-close {
+  color: var(--color-neutral-medium);
+  position: absolute;
+  top: var(--space-s);
+  right: var(--space-m);
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.modal-close:hover,
+.modal-close:focus {
+  color: var(--color-neutral-dark);
+  text-decoration: none;
+}
+
+/* Animações Keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONG Transformando Vidas</title>
+    <meta name="description" content="Conheça a Transformando Vidas. Saiba como você pode ajudar a transformar essas vidas.">
+    <meta name="keywords" content="ONG, projeto social, voluntariado, doação, impacto social">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="container main-nav">
+            <a href="/" class="logo-link" data-link>
+                <img src="img/logo.png" alt="Logo" class="logo-img">
+            </a>
+            
+            <button class="hamburger-menu" id="hamburger-btn" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-links-menu">
+                <li><a href="/" class="active" data-link>Início</a></li>
+                <li class="dropdown">
+                    <a href="/projetos" data-link>Projetos <i class="fas fa-chevron-down fa-xs"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Projeto Educação</a></li>
+                        <li><a href="#">Projeto Meio Ambiente</a></li>
+                        <li><a href="#">Ação Social</a></li>
+                    </ul>
+                </li>
+                <li><a href="/cadastro" data-link>Participe</a></li>
+                <li><a href="#" class="btn btn-primary">Doe Agora</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="app-content"></main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Transformando Vidas. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

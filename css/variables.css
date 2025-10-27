@@ -1,0 +1,47 @@
+/* css/variables.css */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Roboto:wght@400;500&display=swap');
+
+:root {
+  /* 1. PALETA DE CORES (8+ cores) */
+  --color-primary: #005A9C;       /* Azul principal (para botões, links) */
+  --color-primary-dark: #003D6B;  /* Azul escuro (para hover) */
+  --color-secondary: #4CAF50;      /* Verde (para sucesso, ONGs) */
+  --color-accent: #FFC107;        /* Amarelo (para destaque, alertas) */
+  --color-danger: #D32F2F;       /* Vermelho (para erros, alertas) */
+  --color-neutral-dark: #212121;  /* Preto (para títulos) */
+  --color-neutral-medium: #616161; /* Cinza (para texto principal) */
+  --color-neutral-light: #F5F5F5; /* Cinza claro (para fundos) */
+  --color-neutral-border: #E0E0E0;/* Cinza (para bordas) */
+  --color-white: #FFFFFF;
+
+  /* 2. TIPOGRAFIA HIERÁRQUICA (5+ tamanhos) */
+  --font-family-heading: 'Montserrat', sans-serif;
+  --font-family-body: 'Roboto', sans-serif;
+
+  /* Tamanhos de Fonte */
+  --font-size-h1: 2.75rem;  /* 44px */
+  --font-size-h2: 2.25rem;  /* 36px */
+  --font-size-h3: 1.75rem;  /* 28px */
+  --font-size-body: 1rem;    /* 16px */
+  --font-size-small: 0.875rem; /* 14px */
+  --font-size-btn: 1rem;     /* 16px */
+
+  /* Pesos de Fonte */
+  --font-weight-bold: 700;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+
+  /* 3. SISTEMA DE ESPAÇAMENTO MODULAR (Base 8px) */
+  --space-xxs: 0.25rem; /* 4px */
+  --space-xs:  0.5rem;  /* 8px */
+  --space-s:   1rem;    /* 16px */
+  --space-m:   1.5rem;  /* 24px */
+  --space-l:   2rem;    /* 32px */
+  --space-xl:  3rem;    /* 48px */
+  --space-xxl: 4rem;    /* 64px */
+
+  /* Outras Variáveis Globais */
+  --border-radius: 8px;
+  --box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --transition: all 0.3s ease-in-out;
+}

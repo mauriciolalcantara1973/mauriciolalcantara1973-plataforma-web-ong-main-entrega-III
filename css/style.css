@@ -1,0 +1,116 @@
+/* css/style.css */
+
+/* 1. Importa todas as partes modulares */
+@import url('variables.css');
+@import url('layout.css');
+@import url('navigation.css');
+@import url('components.css');
+
+/* 2. Reset Básico e Estilos Globais */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 100%; /* 1rem = 16px */
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family-body);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-neutral-medium);
+  background-color: var(--color-white);
+  line-height: 1.6;
+
+  /* Layout principal com CSS Grid */
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+/* 3. Estilos de Tipografia Hierárquica */
+h1, h2, h3 {
+  font-family: var(--font-family-heading);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-dark);
+  line-height: 1.2;
+  margin-bottom: var(--space-m);
+}
+
+h1 { font-size: var(--font-size-h1); }
+h2 { font-size: var(--font-size-h2); }
+h3 { font-size: var(--font-size-h3); }
+
+p {
+  margin-bottom: var(--space-s);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover, a:focus {
+  color: var(--color-primary-dark);
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* -------------------------------------------------------   daqui pra baixo é novidade da etapa 3 ------------------------------------------------/* 
+
+/* Adicione isso ao seu CSS para limpar o HTML */
+
+/* Estilo que estava 'inline' na logo */
+.logo-img {
+    width: 357.5px;  /* Você tinha 357.5px */
+    height: 181.5px; /* Você tinha 181.5px */
+    object-fit: cover;
+}
+
+/* Estilos que estavam 'inline' na seção de banner */
+.banner-section {
+    background-color: var(--color-neutral-light);
+    text-align: center;
+}
+
+.banner-section img {
+    border-radius: var(--border-radius);
+    margin-bottom: var(--space-m);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.banner-section .btn-primary {
+    margin-right: var(--space-s);
+}
+
+/* Estilo que estava 'inline' nas colunas dos projetos */
+.project-column {
+    margin-bottom: var(--space-m);
+}
+
+/* Estilo que estava 'inline' no formulário */
+.form-container {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Classe de utilidade para mensagens de erro do formulário */
+.form-error-message {
+    color: var(--color-danger);
+    font-size: var(--font-size-small);
+    margin-top: var(--space-xs);
+    display: none; /* Começa escondido */
+}

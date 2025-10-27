@@ -1,0 +1,120 @@
+/* css/layout.css */
+
+/* Estrutura principal */
+main {
+  width: 100%;
+}
+
+footer {
+  background-color: var(--color-neutral-dark);
+  color: var(--color-neutral-light);
+  padding: var(--space-l) 0;
+  text-align: center;
+}
+
+/* Contêiner principal (centraliza o conteúdo) */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Padding de seção padrão */
+.section-padding {
+  padding: var(--space-xl) 0;
+}
+
+/* 1. SISTEMA DE GRID DE 12 COLUNAS (CUSTOMIZADO) */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: -var(--space-s); /* 16px */
+  margin-right: -var(--space-s);
+}
+
+/* Define o "gutter" (espaçamento) para todas as colunas */
+[class^="col-"] {
+  padding-left: var(--space-s);
+  padding-right: var(--space-s);
+  width: 100%;
+}
+
+/* 2. BREAKPOINTS RESPONSIVOS (Mobile-first) */
+
+/* Ponto 1: Celulares (Pequeno - sm) - 576px */
+@media (min-width: 576px) {
+  .col-sm-1 { width: 8.33333%; }
+  .col-sm-2 { width: 16.66667%; }
+  .col-sm-3 { width: 25%; }
+  .col-sm-4 { width: 33.33333%; }
+  .col-sm-5 { width: 41.66667%; }
+  .col-sm-6 { width: 50%; }
+  .col-sm-7 { width: 58.33333%; }
+  .col-sm-8 { width: 66.66667%; }
+  .col-sm-9 { width: 75%; }
+  .col-sm-10 { width: 83.33333%; }
+  .col-sm-11 { width: 91.66667%; }
+  .col-sm-12 { width: 100%; }
+}
+
+/* Ponto 2: Tablets (Médio - md) - 768px */
+@media (min-width: 768px) {
+  .col-md-1 { width: 8.33333%; }
+  .col-md-2 { width: 16.66667%; }
+  .col-md-3 { width: 25%; }
+  .col-md-4 { width: 33.33333%; }
+  .col-md-5 { width: 41.66667%; }
+  .col-md-6 { width: 50%; }
+  .col-md-7 { width: 58.33333%; }
+  .col-md-8 { width: 66.66667%; }
+  .col-md-9 { width: 75%; }
+  .col-md-10 { width: 83.33333%; }
+  .col-md-11 { width: 91.66667%; }
+  .col-md-12 { width: 100%; }
+}
+
+/* Ponto 3: Desktops (Largo - lg) - 992px */
+@media (min-width: 992px) {
+  .col-lg-1 { width: 8.33333%; }
+  .col-lg-2 { width: 16.66667%; }
+  .col-lg-3 { width: 25%; }
+  .col-lg-4 { width: 33.33333%; }
+  .col-lg-5 { width: 41.66667%; }
+  .col-lg-6 { width: 50%; }
+  .col-lg-7 { width: 58.33333%; }
+  .col-lg-8 { width: 66.66667%; }
+  .col-lg-9 { width: 75%; }
+  .col-lg-10 { width: 83.33333%; }
+  .col-lg-11 { width: 91.66667%; }
+  .col-lg-12 { width: 100%; }
+}
+
+/* Ponto 4: Desktops Grandes (Extra Largo - xl) - 1200px */
+@media (min-width: 1200px) {
+  .col-xl-1 { width: 8.33333%; }
+  .col-xl-2 { width: 16.66667%; }
+  .col-xl-3 { width: 25%; }
+  .col-xl-4 { width: 33.33333%; }
+  .col-xl-5 { width: 41.66667%; }
+  .col-xl-6 { width: 50%; }
+  .col-xl-7 { width: 58.33333%; }
+  .col-xl-8 { width: 66.66667%; }
+  .col-xl-9 { width: 75%; }
+  .col-xl-10 { width: 83.33333%; }
+  .col-xl-11 { width: 91.66667%; }
+  .col-xl-12 { width: 100%; }
+}
+
+/* Ponto 5: Desktops Muito Grandes (Extra Extra Largo - xxl) - 1400px */
+@media (min-width: 1400px) {
+  .container {
+      max-width: 1320px;
+  }
+}
+
+/* 3. UTILITÁRIOS FLEXBOX */
+.d-flex { display: flex; }
+.justify-between { justify-content: space-between; }
+.align-center { align-items: center; }
+.text-center { text-align: center; }

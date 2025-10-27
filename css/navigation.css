@@ -1,0 +1,128 @@
+/* css/navigation.css */
+.main-header {
+  background-color: var(--color-white);
+  padding: var(--space-s) 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-link {
+  font-family: var(--font-family-heading);
+  font-size: 1.5rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.logo-link:hover {
+  color: var(--color-primary-dark);
+  text-decoration: none;
+}
+
+.nav-links {
+  list-style: none;
+  display: none; /* Escondido em mobile */
+}
+
+.nav-links li {
+  position: relative;
+  margin-left: var(--space-m);
+}
+
+.nav-links a {
+  font-family: var(--font-family-heading);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-neutral-dark);
+  text-decoration: none;
+  padding: var(--space-xs) var(--space-s);
+  border-radius: var(--border-radius);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: var(--color-neutral-light);
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: var(--color-white);
+  box-shadow: var(--box-shadow);
+  border-radius: var(--border-radius);
+  list-style: none;
+  min-width: 200px;
+  padding: var(--space-xs) 0;
+  z-index: 101;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu li {
+  margin: 0;
+}
+
+.dropdown-menu a {
+  display: block;
+  width: 100%;
+  padding: var(--space-s);
+}
+
+/* Menu Hambúrguer (Mobile) */
+.hamburger-menu {
+  display: block; /* Visível em mobile */
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 1.75rem;
+  color: var(--color-primary);
+}
+
+/* Ponto de interrupção MD (768px) para navegação */
+@media (min-width: 768px) {
+  .hamburger-menu {
+    display: none; /* Esconde o hambúrguer em telas maiores */
+  }
+
+  .nav-links {
+    display: flex; /* Mostra o menu normal em telas maiores */
+    align-items: center;
+  }
+}
+
+/* Estilos para o menu mobile quando aberto (via JS) */
+.nav-links.nav-active {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 70px; /* Altura do header */
+  left: 0;
+  width: 100%;
+  background-color: var(--color-white);
+  box-shadow: var(--box-shadow);
+  padding: var(--space-s);
+}
+
+.nav-links.nav-active li {
+  margin: var(--space-s) 0;
+  width: 100%;
+  text-align: center;
+}
